@@ -1,0 +1,2946 @@
+{
+    "6500001": {
+        "area": "新北市板橋區",
+        "size": 23.1373,
+        "households": 239389,
+        "population": 548692,
+        "male": 264597,
+        "female": 284095
+    },
+    "6500002": {
+        "area": "新北市三重區",
+        "size": 16.317,
+        "households": 173824,
+        "population": 382580,
+        "male": 186312,
+        "female": 196268
+    },
+    "6500003": {
+        "area": "新北市中和區",
+        "size": 20.144,
+        "households": 183629,
+        "population": 402746,
+        "male": 193050,
+        "female": 209696
+    },
+    "6500004": {
+        "area": "新北市永和區",
+        "size": 5.7138,
+        "households": 95979,
+        "population": 210840,
+        "male": 99193,
+        "female": 111647
+    },
+    "6500005": {
+        "area": "新北市新莊區",
+        "size": 19.7383,
+        "households": 177828,
+        "population": 420240,
+        "male": 203380,
+        "female": 216860
+    },
+    "6500006": {
+        "area": "新北市新店區",
+        "size": 120.2255,
+        "households": 144154,
+        "population": 306025,
+        "male": 145795,
+        "female": 160230
+    },
+    "6500007": {
+        "area": "新北市樹林區",
+        "size": 33.1288,
+        "households": 72001,
+        "population": 176724,
+        "male": 87515,
+        "female": 89209
+    },
+    "6500008": {
+        "area": "新北市鶯歌區",
+        "size": 21.1248,
+        "households": 37336,
+        "population": 89362,
+        "male": 44542,
+        "female": 44820
+    },
+    "6500009": {
+        "area": "新北市三峽區",
+        "size": 191.4508,
+        "households": 49373,
+        "population": 115186,
+        "male": 57133,
+        "female": 58053
+    },
+    "6500010": {
+        "area": "新北市淡水區",
+        "size": 70.6565,
+        "households": 107661,
+        "population": 209397,
+        "male": 99076,
+        "female": 110321
+    },
+    "6500011": {
+        "area": "新北市汐止區",
+        "size": 71.2354,
+        "households": 102773,
+        "population": 212581,
+        "male": 102739,
+        "female": 109842
+    },
+    "6500012": {
+        "area": "新北市瑞芳區",
+        "size": 70.7336,
+        "households": 16226,
+        "population": 35319,
+        "male": 17828,
+        "female": 17491
+    },
+    "6500013": {
+        "area": "新北市土城區",
+        "size": 29.5578,
+        "households": 102759,
+        "population": 242739,
+        "male": 118241,
+        "female": 124498
+    },
+    "6500014": {
+        "area": "新北市蘆洲區",
+        "size": 7.4351,
+        "households": 79093,
+        "population": 195681,
+        "male": 95417,
+        "female": 100264
+    },
+    "6500015": {
+        "area": "新北市五股區",
+        "size": 34.8632,
+        "households": 41604,
+        "population": 94921,
+        "male": 47151,
+        "female": 47770
+    },
+    "6500016": {
+        "area": "新北市泰山區",
+        "size": 19.1603,
+        "households": 32627,
+        "population": 78093,
+        "male": 38310,
+        "female": 39783
+    },
+    "6500017": {
+        "area": "新北市林口區",
+        "size": 54.1519,
+        "households": 61623,
+        "population": 139041,
+        "male": 67170,
+        "female": 71871
+    },
+    "6500018": {
+        "area": "新北市深坑區",
+        "size": 20.5787,
+        "households": 10736,
+        "population": 23566,
+        "male": 11710,
+        "female": 11856
+    },
+    "6500019": {
+        "area": "新北市石碇區",
+        "size": 144.3498,
+        "households": 3311,
+        "population": 6874,
+        "male": 3740,
+        "female": 3134
+    },
+    "6500020": {
+        "area": "新北市坪林區",
+        "size": 170.835,
+        "households": 2552,
+        "population": 6088,
+        "male": 3268,
+        "female": 2820
+    },
+    "6500021": {
+        "area": "新北市三芝區",
+        "size": 65.9909,
+        "households": 10795,
+        "population": 21945,
+        "male": 11258,
+        "female": 10687
+    },
+    "6500022": {
+        "area": "新北市石門區",
+        "size": 51.2645,
+        "households": 4246,
+        "population": 9895,
+        "male": 5168,
+        "female": 4727
+    },
+    "6500023": {
+        "area": "新北市八里區",
+        "size": 39.4933,
+        "households": 20061,
+        "population": 43448,
+        "male": 21497,
+        "female": 21951
+    },
+    "6500024": {
+        "area": "新北市平溪區",
+        "size": 71.3382,
+        "households": 2099,
+        "population": 3878,
+        "male": 2193,
+        "female": 1685
+    },
+    "6500025": {
+        "area": "新北市雙溪區",
+        "size": 146.2484,
+        "households": 3510,
+        "population": 7378,
+        "male": 4022,
+        "female": 3356
+    },
+    "6500026": {
+        "area": "新北市貢寮區",
+        "size": 99.9734,
+        "households": 4230,
+        "population": 10319,
+        "male": 5224,
+        "female": 5095
+    },
+    "6500027": {
+        "area": "新北市金山區",
+        "size": 49.2132,
+        "households": 7687,
+        "population": 19607,
+        "male": 9679,
+        "female": 9928
+    },
+    "6500028": {
+        "area": "新北市萬里區",
+        "size": 63.3766,
+        "households": 7962,
+        "population": 20034,
+        "male": 9937,
+        "female": 10097
+    },
+    "6500029": {
+        "area": "新北市烏來區",
+        "size": 321.1306,
+        "households": 1906,
+        "population": 6100,
+        "male": 2955,
+        "female": 3145
+    },
+    "6300001": {
+        "area": "臺北市松山區",
+        "size": 9.2878,
+        "households": 81245,
+        "population": 186698,
+        "male": 86732,
+        "female": 99966
+    },
+    "6300002": {
+        "area": "臺北市信義區",
+        "size": 11.2077,
+        "households": 91056,
+        "population": 200142,
+        "male": 93815,
+        "female": 106327
+    },
+    "6300003": {
+        "area": "臺北市大安區",
+        "size": 11.3614,
+        "households": 120936,
+        "population": 281107,
+        "male": 129543,
+        "female": 151564
+    },
+    "6300004": {
+        "area": "臺北市中山區",
+        "size": 13.6821,
+        "households": 103593,
+        "population": 211011,
+        "male": 96308,
+        "female": 114703
+    },
+    "6300005": {
+        "area": "臺北市中正區",
+        "size": 7.6071,
+        "households": 65937,
+        "population": 143640,
+        "male": 67634,
+        "female": 76006
+    },
+    "6300006": {
+        "area": "臺北市大同區",
+        "size": 5.6815,
+        "households": 54585,
+        "population": 116031,
+        "male": 55335,
+        "female": 60696
+    },
+    "6300007": {
+        "area": "臺北市萬華區",
+        "size": 8.8522,
+        "households": 81422,
+        "population": 167576,
+        "male": 80737,
+        "female": 86839
+    },
+    "6300008": {
+        "area": "臺北市文山區",
+        "size": 31.509,
+        "households": 110999,
+        "population": 252712,
+        "male": 119511,
+        "female": 133201
+    },
+    "6300009": {
+        "area": "臺北市南港區",
+        "size": 21.8424,
+        "households": 49920,
+        "population": 111197,
+        "male": 53473,
+        "female": 57724
+    },
+    "6300010": {
+        "area": "臺北市內湖區",
+        "size": 31.5787,
+        "households": 112154,
+        "population": 266359,
+        "male": 125618,
+        "female": 140741
+    },
+    "6300011": {
+        "area": "臺北市士林區",
+        "size": 62.3682,
+        "households": 109455,
+        "population": 256505,
+        "male": 122512,
+        "female": 133993
+    },
+    "6300012": {
+        "area": "臺北市北投區",
+        "size": 56.8216,
+        "households": 101531,
+        "population": 234555,
+        "male": 111250,
+        "female": 123305
+    },
+    "6800001": {
+        "area": "桃園市桃園區",
+        "size": 34.8046,
+        "households": 210518,
+        "population": 478563,
+        "male": 229500,
+        "female": 249063
+    },
+    "6800002": {
+        "area": "桃園市中壢區",
+        "size": 76.52,
+        "households": 191958,
+        "population": 439184,
+        "male": 213425,
+        "female": 225759
+    },
+    "6800003": {
+        "area": "桃園市大溪區",
+        "size": 105.1206,
+        "households": 37804,
+        "population": 93435,
+        "male": 47274,
+        "female": 46161
+    },
+    "6800004": {
+        "area": "桃園市楊梅區",
+        "size": 89.1229,
+        "households": 75169,
+        "population": 183013,
+        "male": 91096,
+        "female": 91917
+    },
+    "6800005": {
+        "area": "桃園市蘆竹區",
+        "size": 75.5025,
+        "households": 70742,
+        "population": 170526,
+        "male": 83705,
+        "female": 86821
+    },
+    "6800006": {
+        "area": "桃園市大園區",
+        "size": 87.3925,
+        "households": 38956,
+        "population": 90895,
+        "male": 45903,
+        "female": 44992
+    },
+    "6800007": {
+        "area": "桃園市龜山區",
+        "size": 72.0177,
+        "households": 87945,
+        "population": 189106,
+        "male": 92645,
+        "female": 96461
+    },
+    "6800008": {
+        "area": "桃園市八德區",
+        "size": 33.7111,
+        "households": 89242,
+        "population": 216412,
+        "male": 106668,
+        "female": 109744
+    },
+    "6800009": {
+        "area": "桃園市龍潭區",
+        "size": 75.2341,
+        "households": 51342,
+        "population": 126845,
+        "male": 62825,
+        "female": 64020
+    },
+    "6800010": {
+        "area": "桃園市平鎮區",
+        "size": 47.7532,
+        "households": 90775,
+        "population": 227337,
+        "male": 111959,
+        "female": 115378
+    },
+    "6800011": {
+        "area": "桃園市新屋區",
+        "size": 85.0166,
+        "households": 20217,
+        "population": 49734,
+        "male": 26211,
+        "female": 23523
+    },
+    "6800012": {
+        "area": "桃園市觀音區",
+        "size": 87.9807,
+        "households": 32374,
+        "population": 78011,
+        "male": 40075,
+        "female": 37936
+    },
+    "6800013": {
+        "area": "桃園市復興區",
+        "size": 350.7775,
+        "households": 4157,
+        "population": 13241,
+        "male": 6863,
+        "female": 6378
+    },
+    "6600001": {
+        "area": "臺中市中區",
+        "size": 0.8803,
+        "households": 9015,
+        "population": 18083,
+        "male": 8745,
+        "female": 9338
+    },
+    "6600002": {
+        "area": "臺中市東區",
+        "size": 9.2855,
+        "households": 34064,
+        "population": 77823,
+        "male": 38061,
+        "female": 39762
+    },
+    "6600003": {
+        "area": "臺中市南區",
+        "size": 6.8101,
+        "households": 58241,
+        "population": 128150,
+        "male": 60737,
+        "female": 67413
+    },
+    "6600004": {
+        "area": "臺中市西區",
+        "size": 5.7042,
+        "households": 51664,
+        "population": 113128,
+        "male": 52893,
+        "female": 60235
+    },
+    "6600005": {
+        "area": "臺中市北區",
+        "size": 6.9376,
+        "households": 67902,
+        "population": 143386,
+        "male": 67663,
+        "female": 75723
+    },
+    "6600006": {
+        "area": "臺中市西屯區",
+        "size": 39.8467,
+        "households": 106235,
+        "population": 238365,
+        "male": 112975,
+        "female": 125390
+    },
+    "6600007": {
+        "area": "臺中市南屯區",
+        "size": 31.2578,
+        "households": 80419,
+        "population": 185907,
+        "male": 87867,
+        "female": 98040
+    },
+    "6600008": {
+        "area": "臺中市北屯區",
+        "size": 62.7034,
+        "households": 138913,
+        "population": 318293,
+        "male": 150330,
+        "female": 167963
+    },
+    "6600009": {
+        "area": "臺中市豐原區",
+        "size": 41.1845,
+        "households": 60678,
+        "population": 161157,
+        "male": 78856,
+        "female": 82301
+    },
+    "6600010": {
+        "area": "臺中市東勢區",
+        "size": 117.4065,
+        "households": 18664,
+        "population": 46280,
+        "male": 23481,
+        "female": 22799
+    },
+    "6600011": {
+        "area": "臺中市大甲區",
+        "size": 58.5192,
+        "households": 26750,
+        "population": 72759,
+        "male": 36364,
+        "female": 36395
+    },
+    "6600012": {
+        "area": "臺中市清水區",
+        "size": 64.1709,
+        "households": 36079,
+        "population": 90659,
+        "male": 46074,
+        "female": 44585
+    },
+    "6600013": {
+        "area": "臺中市沙鹿區",
+        "size": 40.4604,
+        "households": 39434,
+        "population": 101662,
+        "male": 50759,
+        "female": 50903
+    },
+    "6600014": {
+        "area": "臺中市梧棲區",
+        "size": 16.6049,
+        "households": 27544,
+        "population": 67150,
+        "male": 33286,
+        "female": 33864
+    },
+    "6600015": {
+        "area": "臺中市后里區",
+        "size": 58.9439,
+        "households": 18870,
+        "population": 52633,
+        "male": 26376,
+        "female": 26257
+    },
+    "6600016": {
+        "area": "臺中市神岡區",
+        "size": 35.0445,
+        "households": 22451,
+        "population": 63096,
+        "male": 32172,
+        "female": 30924
+    },
+    "6600017": {
+        "area": "臺中市潭子區",
+        "size": 25.8497,
+        "households": 42609,
+        "population": 109234,
+        "male": 53587,
+        "female": 55647
+    },
+    "6600018": {
+        "area": "臺中市大雅區",
+        "size": 32.4109,
+        "households": 34117,
+        "population": 94474,
+        "male": 46867,
+        "female": 47607
+    },
+    "6600019": {
+        "area": "臺中市新社區",
+        "size": 68.8874,
+        "households": 8513,
+        "population": 22497,
+        "male": 11584,
+        "female": 10913
+    },
+    "6600020": {
+        "area": "臺中市石岡區",
+        "size": 18.2105,
+        "households": 5127,
+        "population": 13612,
+        "male": 6994,
+        "female": 6618
+    },
+    "6600021": {
+        "area": "臺中市外埔區",
+        "size": 42.4099,
+        "households": 11286,
+        "population": 30659,
+        "male": 15646,
+        "female": 15013
+    },
+    "6600022": {
+        "area": "臺中市大安區",
+        "size": 27.4045,
+        "households": 6179,
+        "population": 17360,
+        "male": 9121,
+        "female": 8239
+    },
+    "6600023": {
+        "area": "臺中市烏日區",
+        "size": 43.4032,
+        "households": 33770,
+        "population": 82344,
+        "male": 40693,
+        "female": 41651
+    },
+    "6600024": {
+        "area": "臺中市大肚區",
+        "size": 37.0024,
+        "households": 20675,
+        "population": 54955,
+        "male": 27874,
+        "female": 27081
+    },
+    "6600025": {
+        "area": "臺中市龍井區",
+        "size": 38.0377,
+        "households": 29835,
+        "population": 79303,
+        "male": 39756,
+        "female": 39547
+    },
+    "6600026": {
+        "area": "臺中市霧峰區",
+        "size": 98.0779,
+        "households": 23079,
+        "population": 62303,
+        "male": 31586,
+        "female": 30717
+    },
+    "6600027": {
+        "area": "臺中市太平區",
+        "size": 120.7473,
+        "households": 80224,
+        "population": 201508,
+        "male": 98824,
+        "female": 102684
+    },
+    "6600028": {
+        "area": "臺中市大里區",
+        "size": 28.8758,
+        "households": 80976,
+        "population": 210520,
+        "male": 102223,
+        "female": 108297
+    },
+    "6600029": {
+        "area": "臺中市和平區",
+        "size": 1037.8192,
+        "households": 4740,
+        "population": 10458,
+        "male": 5560,
+        "female": 4898
+    },
+    "6700001": {
+        "area": "臺南市新營區",
+        "size": 38.5386,
+        "households": 32061,
+        "population": 74264,
+        "male": 36265,
+        "female": 37999
+    },
+    "6700002": {
+        "area": "臺南市鹽水區",
+        "size": 52.2455,
+        "households": 10421,
+        "population": 23432,
+        "male": 12175,
+        "female": 11257
+    },
+    "6700003": {
+        "area": "臺南市白河區",
+        "size": 126.4046,
+        "households": 10775,
+        "population": 24764,
+        "male": 12890,
+        "female": 11874
+    },
+    "6700004": {
+        "area": "臺南市柳營區",
+        "size": 61.2929,
+        "households": 8401,
+        "population": 19738,
+        "male": 10263,
+        "female": 9475
+    },
+    "6700005": {
+        "area": "臺南市後壁區",
+        "size": 72.2189,
+        "households": 9030,
+        "population": 20680,
+        "male": 10683,
+        "female": 9997
+    },
+    "6700006": {
+        "area": "臺南市東山區",
+        "size": 124.9178,
+        "households": 8165,
+        "population": 18300,
+        "male": 9743,
+        "female": 8557
+    },
+    "6700007": {
+        "area": "臺南市麻豆區",
+        "size": 53.9744,
+        "households": 17934,
+        "population": 42722,
+        "male": 21596,
+        "female": 21126
+    },
+    "6700008": {
+        "area": "臺南市下營區",
+        "size": 33.5291,
+        "households": 9500,
+        "population": 21604,
+        "male": 11119,
+        "female": 10485
+    },
+    "6700009": {
+        "area": "臺南市六甲區",
+        "size": 67.5471,
+        "households": 8604,
+        "population": 20744,
+        "male": 10704,
+        "female": 10040
+    },
+    "6700010": {
+        "area": "臺南市官田區",
+        "size": 70.7953,
+        "households": 8726,
+        "population": 20512,
+        "male": 10442,
+        "female": 10070
+    },
+    "6700011": {
+        "area": "臺南市大內區",
+        "size": 70.3125,
+        "households": 3666,
+        "population": 8388,
+        "male": 4502,
+        "female": 3886
+    },
+    "6700012": {
+        "area": "臺南市佳里區",
+        "size": 38.9422,
+        "households": 23628,
+        "population": 58166,
+        "male": 28629,
+        "female": 29537
+    },
+    "6700013": {
+        "area": "臺南市學甲區",
+        "size": 53.9919,
+        "households": 10324,
+        "population": 24303,
+        "male": 12444,
+        "female": 11859
+    },
+    "6700014": {
+        "area": "臺南市西港區",
+        "size": 33.7666,
+        "households": 9722,
+        "population": 24794,
+        "male": 12480,
+        "female": 12314
+    },
+    "6700015": {
+        "area": "臺南市七股區",
+        "size": 110.1492,
+        "households": 8121,
+        "population": 20366,
+        "male": 10547,
+        "female": 9819
+    },
+    "6700016": {
+        "area": "臺南市將軍區",
+        "size": 41.9796,
+        "households": 7121,
+        "population": 17523,
+        "male": 8937,
+        "female": 8586
+    },
+    "6700017": {
+        "area": "臺南市北門區",
+        "size": 44.1003,
+        "households": 3918,
+        "population": 9374,
+        "male": 4729,
+        "female": 4645
+    },
+    "6700018": {
+        "area": "臺南市新化區",
+        "size": 62.0579,
+        "households": 16248,
+        "population": 41864,
+        "male": 21102,
+        "female": 20762
+    },
+    "6700019": {
+        "area": "臺南市善化區",
+        "size": 55.3097,
+        "households": 23567,
+        "population": 53935,
+        "male": 27089,
+        "female": 26846
+    },
+    "6700020": {
+        "area": "臺南市新市區",
+        "size": 47.8096,
+        "households": 15926,
+        "population": 38283,
+        "male": 19215,
+        "female": 19068
+    },
+    "6700021": {
+        "area": "臺南市安定區",
+        "size": 31.27,
+        "households": 12000,
+        "population": 29712,
+        "male": 15251,
+        "female": 14461
+    },
+    "6700022": {
+        "area": "臺南市山上區",
+        "size": 27.878,
+        "households": 2793,
+        "population": 6742,
+        "male": 3572,
+        "female": 3170
+    },
+    "6700023": {
+        "area": "臺南市玉井區",
+        "size": 76.3662,
+        "households": 5450,
+        "population": 12597,
+        "male": 6505,
+        "female": 6092
+    },
+    "6700024": {
+        "area": "臺南市楠西區",
+        "size": 109.6316,
+        "households": 3555,
+        "population": 8321,
+        "male": 4390,
+        "female": 3931
+    },
+    "6700025": {
+        "area": "臺南市南化區",
+        "size": 171.5198,
+        "households": 2831,
+        "population": 7537,
+        "male": 4057,
+        "female": 3480
+    },
+    "6700026": {
+        "area": "臺南市左鎮區",
+        "size": 74.9025,
+        "households": 1782,
+        "population": 4080,
+        "male": 2324,
+        "female": 1756
+    },
+    "6700027": {
+        "area": "臺南市仁德區",
+        "size": 50.7664,
+        "households": 32581,
+        "population": 77620,
+        "male": 38842,
+        "female": 38778
+    },
+    "6700028": {
+        "area": "臺南市歸仁區",
+        "size": 55.7913,
+        "households": 28115,
+        "population": 71109,
+        "male": 35652,
+        "female": 35457
+    },
+    "6700029": {
+        "area": "臺南市關廟區",
+        "size": 53.6413,
+        "households": 12646,
+        "population": 33051,
+        "male": 16831,
+        "female": 16220
+    },
+    "6700030": {
+        "area": "臺南市龍崎區",
+        "size": 64.0814,
+        "households": 1430,
+        "population": 3204,
+        "male": 1765,
+        "female": 1439
+    },
+    "6700031": {
+        "area": "臺南市永康區",
+        "size": 40.2753,
+        "households": 99236,
+        "population": 235824,
+        "male": 115058,
+        "female": 120766
+    },
+    "6700032": {
+        "area": "臺南市東區",
+        "size": 13.4156,
+        "households": 79515,
+        "population": 180068,
+        "male": 85215,
+        "female": 94853
+    },
+    "6700033": {
+        "area": "臺南市南區",
+        "size": 27.2681,
+        "households": 50489,
+        "population": 118533,
+        "male": 58006,
+        "female": 60527
+    },
+    "6700034": {
+        "area": "臺南市北區",
+        "size": 10.434,
+        "households": 56007,
+        "population": 125228,
+        "male": 60239,
+        "female": 64989
+    },
+    "6700035": {
+        "area": "臺南市安南區",
+        "size": 107.2016,
+        "households": 79253,
+        "population": 204717,
+        "male": 102308,
+        "female": 102409
+    },
+    "6700036": {
+        "area": "臺南市安平區",
+        "size": 11.0663,
+        "households": 32998,
+        "population": 71791,
+        "male": 33458,
+        "female": 38333
+    },
+    "6700037": {
+        "area": "臺南市中西區",
+        "size": 6.26,
+        "households": 34553,
+        "population": 75055,
+        "male": 36138,
+        "female": 38917
+    },
+    "6400001": {
+        "area": "高雄市鹽埕區",
+        "size": 1.4161,
+        "households": 11185,
+        "population": 21746,
+        "male": 10678,
+        "female": 11068
+    },
+    "6400002": {
+        "area": "高雄市鼓山區",
+        "size": 14.7523,
+        "households": 64919,
+        "population": 140403,
+        "male": 66567,
+        "female": 73836
+    },
+    "6400003": {
+        "area": "高雄市左營區",
+        "size": 19.3823,
+        "households": 89794,
+        "population": 197626,
+        "male": 93370,
+        "female": 104256
+    },
+    "6400004": {
+        "area": "高雄市楠梓區",
+        "size": 25.8276,
+        "households": 86537,
+        "population": 195435,
+        "male": 95001,
+        "female": 100434
+    },
+    "6400005": {
+        "area": "高雄市三民區",
+        "size": 19.7866,
+        "households": 150500,
+        "population": 328090,
+        "male": 156334,
+        "female": 171756
+    },
+    "6400006": {
+        "area": "高雄市新興區",
+        "size": 1.9764,
+        "households": 25328,
+        "population": 49458,
+        "male": 23419,
+        "female": 26039
+    },
+    "6400007": {
+        "area": "高雄市前金區",
+        "size": 1.8573,
+        "households": 15301,
+        "population": 27582,
+        "male": 12834,
+        "female": 14748
+    },
+    "6400008": {
+        "area": "高雄市苓雅區",
+        "size": 8.1522,
+        "households": 77430,
+        "population": 160532,
+        "male": 75830,
+        "female": 84702
+    },
+    "6400009": {
+        "area": "高雄市前鎮區",
+        "size": 19.1207,
+        "households": 82687,
+        "population": 175862,
+        "male": 85372,
+        "female": 90490
+    },
+    "6400010": {
+        "area": "高雄市旗津區",
+        "size": 1.4639,
+        "households": 10510,
+        "population": 24625,
+        "male": 12575,
+        "female": 12050
+    },
+    "6400011": {
+        "area": "高雄市小港區",
+        "size": 45.4426,
+        "households": 72211,
+        "population": 153032,
+        "male": 75110,
+        "female": 77922
+    },
+    "6400012": {
+        "area": "高雄市鳳山區",
+        "size": 26.759,
+        "households": 155395,
+        "population": 352217,
+        "male": 170466,
+        "female": 181751
+    },
+    "6400013": {
+        "area": "高雄市林園區",
+        "size": 32.286,
+        "households": 28626,
+        "population": 67085,
+        "male": 33498,
+        "female": 33587
+    },
+    "6400014": {
+        "area": "高雄市大寮區",
+        "size": 71.04,
+        "households": 47826,
+        "population": 111984,
+        "male": 56507,
+        "female": 55477
+    },
+    "6400015": {
+        "area": "高雄市大樹區",
+        "size": 66.9811,
+        "households": 15104,
+        "population": 39791,
+        "male": 20194,
+        "female": 19597
+    },
+    "6400016": {
+        "area": "高雄市大社區",
+        "size": 26.5848,
+        "households": 14528,
+        "population": 33609,
+        "male": 16980,
+        "female": 16629
+    },
+    "6400017": {
+        "area": "高雄市仁武區",
+        "size": 36.0808,
+        "households": 44665,
+        "population": 100564,
+        "male": 50301,
+        "female": 50263
+    },
+    "6400018": {
+        "area": "高雄市鳥松區",
+        "size": 24.5927,
+        "households": 20543,
+        "population": 43423,
+        "male": 21689,
+        "female": 21734
+    },
+    "6400019": {
+        "area": "高雄市岡山區",
+        "size": 47.9421,
+        "households": 38362,
+        "population": 94274,
+        "male": 46270,
+        "female": 48004
+    },
+    "6400020": {
+        "area": "高雄市橋頭區",
+        "size": 25.9379,
+        "households": 19493,
+        "population": 43450,
+        "male": 21675,
+        "female": 21775
+    },
+    "6400021": {
+        "area": "高雄市燕巢區",
+        "size": 65.395,
+        "households": 11523,
+        "population": 28252,
+        "male": 14743,
+        "female": 13509
+    },
+    "6400022": {
+        "area": "高雄市田寮區",
+        "size": 92.6802,
+        "households": 2950,
+        "population": 6066,
+        "male": 3362,
+        "female": 2704
+    },
+    "6400023": {
+        "area": "高雄市阿蓮區",
+        "size": 34.6164,
+        "households": 10006,
+        "population": 26615,
+        "male": 13316,
+        "female": 13299
+    },
+    "6400024": {
+        "area": "高雄市路竹區",
+        "size": 48.4348,
+        "households": 18044,
+        "population": 48674,
+        "male": 24650,
+        "female": 24024
+    },
+    "6400025": {
+        "area": "高雄市湖內區",
+        "size": 20.1615,
+        "households": 12068,
+        "population": 29206,
+        "male": 14819,
+        "female": 14387
+    },
+    "6400026": {
+        "area": "高雄市茄萣區",
+        "size": 15.7624,
+        "households": 10972,
+        "population": 28575,
+        "male": 14535,
+        "female": 14040
+    },
+    "6400027": {
+        "area": "高雄市永安區",
+        "size": 22.6141,
+        "households": 5845,
+        "population": 13417,
+        "male": 6630,
+        "female": 6787
+    },
+    "6400028": {
+        "area": "高雄市彌陀區",
+        "size": 14.7772,
+        "households": 6992,
+        "population": 17660,
+        "male": 8946,
+        "female": 8714
+    },
+    "6400029": {
+        "area": "高雄市梓官區",
+        "size": 11.5967,
+        "households": 14046,
+        "population": 34568,
+        "male": 17673,
+        "female": 16895
+    },
+    "6400030": {
+        "area": "高雄市旗山區",
+        "size": 94.6122,
+        "households": 14402,
+        "population": 33194,
+        "male": 16975,
+        "female": 16219
+    },
+    "6400031": {
+        "area": "高雄市美濃區",
+        "size": 120.0316,
+        "households": 16083,
+        "population": 35897,
+        "male": 18868,
+        "female": 17029
+    },
+    "6400032": {
+        "area": "高雄市六龜區",
+        "size": 194.1584,
+        "households": 5385,
+        "population": 11132,
+        "male": 5974,
+        "female": 5158
+    },
+    "6400033": {
+        "area": "高雄市甲仙區",
+        "size": 124.034,
+        "households": 2299,
+        "population": 5229,
+        "male": 2756,
+        "female": 2473
+    },
+    "6400034": {
+        "area": "高雄市杉林區",
+        "size": 104.0036,
+        "households": 4851,
+        "population": 10463,
+        "male": 5710,
+        "female": 4753
+    },
+    "6400035": {
+        "area": "高雄市內門區",
+        "size": 95.6224,
+        "households": 5259,
+        "population": 12488,
+        "male": 6726,
+        "female": 5762
+    },
+    "6400036": {
+        "area": "高雄市茂林區",
+        "size": 194,
+        "households": 647,
+        "population": 1885,
+        "male": 925,
+        "female": 960
+    },
+    "6400037": {
+        "area": "高雄市桃源區",
+        "size": 928.98,
+        "households": 1481,
+        "population": 4184,
+        "male": 2166,
+        "female": 2018
+    },
+    "6400038": {
+        "area": "高雄市那瑪夏區",
+        "size": 252.9895,
+        "households": 954,
+        "population": 3113,
+        "male": 1591,
+        "female": 1522
+    },
+    "1000201": {
+        "area": "宜蘭縣宜蘭市",
+        "size": 29.408,
+        "households": 41333,
+        "population": 94262,
+        "male": 45703,
+        "female": 48559
+    },
+    "1000202": {
+        "area": "宜蘭縣羅東鎮",
+        "size": 11.3448,
+        "households": 28917,
+        "population": 68533,
+        "male": 32354,
+        "female": 36179
+    },
+    "1000203": {
+        "area": "宜蘭縣蘇澳鎮",
+        "size": 89.0196,
+        "households": 15244,
+        "population": 36290,
+        "male": 18371,
+        "female": 17919
+    },
+    "1000204": {
+        "area": "宜蘭縣頭城鎮",
+        "size": 100.893,
+        "households": 11594,
+        "population": 27786,
+        "male": 14245,
+        "female": 13541
+    },
+    "1000205": {
+        "area": "宜蘭縣礁溪鄉",
+        "size": 101.4278,
+        "households": 17863,
+        "population": 36570,
+        "male": 18693,
+        "female": 17877
+    },
+    "1000206": {
+        "area": "宜蘭縣壯圍鄉",
+        "size": 38.4769,
+        "households": 10400,
+        "population": 24554,
+        "male": 12761,
+        "female": 11793
+    },
+    "1000207": {
+        "area": "宜蘭縣員山鄉",
+        "size": 111.9106,
+        "households": 13730,
+        "population": 32300,
+        "male": 16946,
+        "female": 15354
+    },
+    "1000208": {
+        "area": "宜蘭縣冬山鄉",
+        "size": 79.8573,
+        "households": 22483,
+        "population": 52822,
+        "male": 26645,
+        "female": 26177
+    },
+    "1000209": {
+        "area": "宜蘭縣五結鄉",
+        "size": 38.8671,
+        "households": 18699,
+        "population": 41804,
+        "male": 20995,
+        "female": 20809
+    },
+    "1000210": {
+        "area": "宜蘭縣三星鄉",
+        "size": 144.2238,
+        "households": 10211,
+        "population": 21472,
+        "male": 11497,
+        "female": 9975
+    },
+    "1000211": {
+        "area": "宜蘭縣大同鄉",
+        "size": 657.5442,
+        "households": 2098,
+        "population": 6041,
+        "male": 3238,
+        "female": 2803
+    },
+    "1000212": {
+        "area": "宜蘭縣南澳鄉",
+        "size": 740.652,
+        "households": 2199,
+        "population": 6236,
+        "male": 3145,
+        "female": 3091
+    },
+    "1000401": {
+        "area": "新竹縣竹北市",
+        "size": 46.8341,
+        "households": 90950,
+        "population": 220941,
+        "male": 109722,
+        "female": 111219
+    },
+    "1000404": {
+        "area": "新竹縣關西鎮",
+        "size": 125.5193,
+        "households": 10030,
+        "population": 27444,
+        "male": 14552,
+        "female": 12892
+    },
+    "1000403": {
+        "area": "新竹縣新埔鎮",
+        "size": 72.1911,
+        "households": 13830,
+        "population": 33259,
+        "male": 17728,
+        "female": 15531
+    },
+    "1000402": {
+        "area": "新竹縣竹東鎮",
+        "size": 53.5133,
+        "households": 39899,
+        "population": 97621,
+        "male": 49168,
+        "female": 48453
+    },
+    "1000405": {
+        "area": "新竹縣湖口鄉",
+        "size": 58.4303,
+        "households": 35363,
+        "population": 85078,
+        "male": 42810,
+        "female": 42268
+    },
+    "1000408": {
+        "area": "新竹縣橫山鄉",
+        "size": 66.3502,
+        "households": 4520,
+        "population": 11908,
+        "male": 6408,
+        "female": 5500
+    },
+    "1000406": {
+        "area": "新竹縣新豐鄉",
+        "size": 46.3496,
+        "households": 23841,
+        "population": 60012,
+        "male": 30766,
+        "female": 29246
+    },
+    "1000407": {
+        "area": "新竹縣芎林鄉",
+        "size": 40.7858,
+        "households": 8291,
+        "population": 20352,
+        "male": 10789,
+        "female": 9563
+    },
+    "1000410": {
+        "area": "新竹縣寶山鄉",
+        "size": 64.7871,
+        "households": 6662,
+        "population": 14573,
+        "male": 7833,
+        "female": 6740
+    },
+    "1000409": {
+        "area": "新竹縣北埔鄉",
+        "size": 50.6676,
+        "households": 3182,
+        "population": 8242,
+        "male": 4503,
+        "female": 3739
+    },
+    "1000411": {
+        "area": "新竹縣峨眉鄉",
+        "size": 46.801,
+        "households": 2120,
+        "population": 4950,
+        "male": 2720,
+        "female": 2230
+    },
+    "1000412": {
+        "area": "新竹縣尖石鄉",
+        "size": 527.5795,
+        "households": 2997,
+        "population": 9476,
+        "male": 4928,
+        "female": 4548
+    },
+    "1000413": {
+        "area": "新竹縣五峰鄉",
+        "size": 227.728,
+        "households": 1790,
+        "population": 4410,
+        "male": 2356,
+        "female": 2054
+    },
+    "1000501": {
+        "area": "苗栗縣苗栗市",
+        "size": 37.8878,
+        "households": 35347,
+        "population": 85516,
+        "male": 42259,
+        "female": 43257
+    },
+    "1000505": {
+        "area": "苗栗縣頭份市",
+        "size": 53.3205,
+        "households": 43770,
+        "population": 108268,
+        "male": 54545,
+        "female": 53723
+    },
+    "1000502": {
+        "area": "苗栗縣苑裡鎮",
+        "size": 68.2473,
+        "households": 16912,
+        "population": 42984,
+        "male": 22382,
+        "female": 20602
+    },
+    "1000503": {
+        "area": "苗栗縣通霄鎮",
+        "size": 107.8486,
+        "households": 11940,
+        "population": 30493,
+        "male": 16139,
+        "female": 14354
+    },
+    "1000504": {
+        "area": "苗栗縣竹南鎮",
+        "size": 37.5592,
+        "households": 36937,
+        "population": 91562,
+        "male": 45952,
+        "female": 45610
+    },
+    "1000506": {
+        "area": "苗栗縣後龍鎮",
+        "size": 75.8079,
+        "households": 13151,
+        "population": 33403,
+        "male": 17576,
+        "female": 15827
+    },
+    "1000507": {
+        "area": "苗栗縣卓蘭鎮",
+        "size": 76.3153,
+        "households": 5767,
+        "population": 14360,
+        "male": 7511,
+        "female": 6849
+    },
+    "1000508": {
+        "area": "苗栗縣大湖鄉",
+        "size": 90.8396,
+        "households": 5124,
+        "population": 12176,
+        "male": 6494,
+        "female": 5682
+    },
+    "1000509": {
+        "area": "苗栗縣公館鄉",
+        "size": 71.4523,
+        "households": 11635,
+        "population": 30318,
+        "male": 15763,
+        "female": 14555
+    },
+    "1000510": {
+        "area": "苗栗縣銅鑼鄉",
+        "size": 78.3805,
+        "households": 6483,
+        "population": 16169,
+        "male": 8529,
+        "female": 7640
+    },
+    "1000511": {
+        "area": "苗栗縣南庄鄉",
+        "size": 165.4938,
+        "households": 3810,
+        "population": 8579,
+        "male": 4674,
+        "female": 3905
+    },
+    "1000512": {
+        "area": "苗栗縣頭屋鄉",
+        "size": 52.5046,
+        "households": 3765,
+        "population": 9352,
+        "male": 5005,
+        "female": 4347
+    },
+    "1000513": {
+        "area": "苗栗縣三義鄉",
+        "size": 69.3424,
+        "households": 5802,
+        "population": 14424,
+        "male": 7650,
+        "female": 6774
+    },
+    "1000514": {
+        "area": "苗栗縣西湖鄉",
+        "size": 41.0758,
+        "households": 2577,
+        "population": 5831,
+        "male": 3308,
+        "female": 2523
+    },
+    "1000515": {
+        "area": "苗栗縣造橋鄉",
+        "size": 47.9978,
+        "households": 4501,
+        "population": 11483,
+        "male": 6098,
+        "female": 5385
+    },
+    "1000516": {
+        "area": "苗栗縣三灣鄉",
+        "size": 52.2964,
+        "households": 2303,
+        "population": 5688,
+        "male": 3111,
+        "female": 2577
+    },
+    "1000517": {
+        "area": "苗栗縣獅潭鄉",
+        "size": 79.4324,
+        "households": 1741,
+        "population": 3946,
+        "male": 2160,
+        "female": 1786
+    },
+    "1000518": {
+        "area": "苗栗縣泰安鄉",
+        "size": 614.5127,
+        "households": 1978,
+        "population": 5429,
+        "male": 2918,
+        "female": 2511
+    },
+    "1000701": {
+        "area": "彰化縣彰化市",
+        "size": 65.6947,
+        "households": 85419,
+        "population": 219336,
+        "male": 107337,
+        "female": 111999
+    },
+    "1000710": {
+        "area": "彰化縣員林市",
+        "size": 40.038,
+        "households": 46505,
+        "population": 121769,
+        "male": 59767,
+        "female": 62002
+    },
+    "1000702": {
+        "area": "彰化縣鹿港鎮",
+        "size": 39.4625,
+        "households": 28696,
+        "population": 81874,
+        "male": 41458,
+        "female": 40416
+    },
+    "1000703": {
+        "area": "彰化縣和美鎮",
+        "size": 39.9345,
+        "households": 31755,
+        "population": 86228,
+        "male": 43797,
+        "female": 42431
+    },
+    "1000719": {
+        "area": "彰化縣北斗鎮",
+        "size": 19.2547,
+        "households": 12576,
+        "population": 32933,
+        "male": 16466,
+        "female": 16467
+    },
+    "1000711": {
+        "area": "彰化縣溪湖鎮",
+        "size": 32.0592,
+        "households": 19011,
+        "population": 52636,
+        "male": 26543,
+        "female": 26093
+    },
+    "1000712": {
+        "area": "彰化縣田中鎮",
+        "size": 34.6056,
+        "households": 14509,
+        "population": 38069,
+        "male": 19393,
+        "female": 18676
+    },
+    "1000720": {
+        "area": "彰化縣二林鎮",
+        "size": 92.8478,
+        "households": 17577,
+        "population": 46124,
+        "male": 23709,
+        "female": 22415
+    },
+    "1000704": {
+        "area": "彰化縣線西鄉",
+        "size": 18.0856,
+        "households": 5407,
+        "population": 16000,
+        "male": 8237,
+        "female": 7763
+    },
+    "1000705": {
+        "area": "彰化縣伸港鄉",
+        "size": 22.3268,
+        "households": 12849,
+        "population": 37939,
+        "male": 18999,
+        "female": 18940
+    },
+    "1000706": {
+        "area": "彰化縣福興鄉",
+        "size": 49.8934,
+        "households": 15445,
+        "population": 44056,
+        "male": 22959,
+        "female": 21097
+    },
+    "1000707": {
+        "area": "彰化縣秀水鄉",
+        "size": 29.3447,
+        "households": 12965,
+        "population": 37137,
+        "male": 19159,
+        "female": 17978
+    },
+    "1000708": {
+        "area": "彰化縣花壇鄉",
+        "size": 36.3469,
+        "households": 15919,
+        "population": 42986,
+        "male": 21989,
+        "female": 20997
+    },
+    "1000709": {
+        "area": "彰化縣芬園鄉",
+        "size": 38.0204,
+        "households": 7576,
+        "population": 21219,
+        "male": 11146,
+        "female": 10073
+    },
+    "1000713": {
+        "area": "彰化縣大村鄉",
+        "size": 30.7837,
+        "households": 13803,
+        "population": 38604,
+        "male": 19648,
+        "female": 18956
+    },
+    "1000714": {
+        "area": "彰化縣埔鹽鄉",
+        "size": 38.6081,
+        "households": 10949,
+        "population": 29883,
+        "male": 15770,
+        "female": 14113
+    },
+    "1000715": {
+        "area": "彰化縣埔心鄉",
+        "size": 20.9526,
+        "households": 12386,
+        "population": 32963,
+        "male": 16917,
+        "female": 16046
+    },
+    "1000716": {
+        "area": "彰化縣永靖鄉",
+        "size": 20.6382,
+        "households": 12271,
+        "population": 34076,
+        "male": 17597,
+        "female": 16479
+    },
+    "1000717": {
+        "area": "彰化縣社頭鄉",
+        "size": 36.1449,
+        "households": 14760,
+        "population": 40141,
+        "male": 20624,
+        "female": 19517
+    },
+    "1000718": {
+        "area": "彰化縣二水鄉",
+        "size": 29.4449,
+        "households": 5390,
+        "population": 13115,
+        "male": 6904,
+        "female": 6211
+    },
+    "1000721": {
+        "area": "彰化縣田尾鄉",
+        "size": 24.0375,
+        "households": 9129,
+        "population": 25042,
+        "male": 12962,
+        "female": 12080
+    },
+    "1000722": {
+        "area": "彰化縣埤頭鄉",
+        "size": 42.7508,
+        "households": 10102,
+        "population": 27776,
+        "male": 14337,
+        "female": 13439
+    },
+    "1000723": {
+        "area": "彰化縣芳苑鄉",
+        "size": 91.3827,
+        "households": 10985,
+        "population": 29699,
+        "male": 15744,
+        "female": 13955
+    },
+    "1000724": {
+        "area": "彰化縣大城鄉",
+        "size": 63.7406,
+        "households": 5191,
+        "population": 14061,
+        "male": 7593,
+        "female": 6468
+    },
+    "1000725": {
+        "area": "彰化縣竹塘鄉",
+        "size": 42.1662,
+        "households": 4928,
+        "population": 13905,
+        "male": 7318,
+        "female": 6587
+    },
+    "1000726": {
+        "area": "彰化縣溪州鄉",
+        "size": 75.831,
+        "households": 9878,
+        "population": 27059,
+        "male": 14092,
+        "female": 12967
+    },
+    "1000801": {
+        "area": "南投縣南投市",
+        "size": 71.6021,
+        "households": 38499,
+        "population": 95848,
+        "male": 47555,
+        "female": 48293
+    },
+    "1000802": {
+        "area": "南投縣埔里鎮",
+        "size": 162.2227,
+        "households": 31037,
+        "population": 75729,
+        "male": 37327,
+        "female": 38402
+    },
+    "1000803": {
+        "area": "南投縣草屯鎮",
+        "size": 104.0327,
+        "households": 38156,
+        "population": 98092,
+        "male": 48803,
+        "female": 49289
+    },
+    "1000804": {
+        "area": "南投縣竹山鎮",
+        "size": 247.3339,
+        "households": 21075,
+        "population": 49687,
+        "male": 25259,
+        "female": 24428
+    },
+    "1000805": {
+        "area": "南投縣集集鎮",
+        "size": 49.7268,
+        "households": 4456,
+        "population": 10400,
+        "male": 5361,
+        "female": 5039
+    },
+    "1000806": {
+        "area": "南投縣名間鄉",
+        "size": 83.0955,
+        "households": 13551,
+        "population": 34237,
+        "male": 18016,
+        "female": 16221
+    },
+    "1000807": {
+        "area": "南投縣鹿谷鄉",
+        "size": 141.8981,
+        "households": 7799,
+        "population": 15352,
+        "male": 8189,
+        "female": 7163
+    },
+    "1000808": {
+        "area": "南投縣中寮鄉",
+        "size": 146.6541,
+        "households": 5622,
+        "population": 12762,
+        "male": 6974,
+        "female": 5788
+    },
+    "1000809": {
+        "area": "南投縣魚池鄉",
+        "size": 121.3735,
+        "households": 5740,
+        "population": 14021,
+        "male": 7343,
+        "female": 6678
+    },
+    "1000810": {
+        "area": "南投縣國姓鄉",
+        "size": 175.7042,
+        "households": 7064,
+        "population": 15821,
+        "male": 8546,
+        "female": 7275
+    },
+    "1000811": {
+        "area": "南投縣水里鄉",
+        "size": 106.8424,
+        "households": 7125,
+        "population": 15334,
+        "male": 8011,
+        "female": 7323
+    },
+    "1000812": {
+        "area": "南投縣信義鄉",
+        "size": 1422.4188,
+        "households": 5246,
+        "population": 14792,
+        "male": 7882,
+        "female": 6910
+    },
+    "1000813": {
+        "area": "南投縣仁愛鄉",
+        "size": 1273.5312,
+        "households": 4961,
+        "population": 15263,
+        "male": 7843,
+        "female": 7420
+    },
+    "1000901": {
+        "area": "雲林縣斗六市",
+        "size": 93.7151,
+        "households": 44851,
+        "population": 108990,
+        "male": 53367,
+        "female": 55623
+    },
+    "1000902": {
+        "area": "雲林縣斗南鎮",
+        "size": 48.1505,
+        "households": 18067,
+        "population": 43251,
+        "male": 21799,
+        "female": 21452
+    },
+    "1000903": {
+        "area": "雲林縣虎尾鎮",
+        "size": 68.742,
+        "households": 29847,
+        "population": 71197,
+        "male": 35557,
+        "female": 35640
+    },
+    "1000904": {
+        "area": "雲林縣西螺鎮",
+        "size": 49.7985,
+        "households": 16786,
+        "population": 43801,
+        "male": 21926,
+        "female": 21875
+    },
+    "1000905": {
+        "area": "雲林縣土庫鎮",
+        "size": 49.0212,
+        "households": 10599,
+        "population": 27184,
+        "male": 14114,
+        "female": 13070
+    },
+    "1000906": {
+        "area": "雲林縣北港鎮",
+        "size": 41.4999,
+        "households": 16678,
+        "population": 36779,
+        "male": 18785,
+        "female": 17994
+    },
+    "1000907": {
+        "area": "雲林縣古坑鄉",
+        "size": 166.6059,
+        "households": 12212,
+        "population": 28939,
+        "male": 15077,
+        "female": 13862
+    },
+    "1000908": {
+        "area": "雲林縣大埤鄉",
+        "size": 44.9973,
+        "households": 6970,
+        "population": 17339,
+        "male": 9190,
+        "female": 8149
+    },
+    "1000909": {
+        "area": "雲林縣莿桐鄉",
+        "size": 50.8502,
+        "households": 10176,
+        "population": 27102,
+        "male": 14009,
+        "female": 13093
+    },
+    "1000910": {
+        "area": "雲林縣林內鄉",
+        "size": 37.6035,
+        "households": 6311,
+        "population": 16318,
+        "male": 8545,
+        "female": 7773
+    },
+    "1000911": {
+        "area": "雲林縣二崙鄉",
+        "size": 59.5625,
+        "households": 9459,
+        "population": 23982,
+        "male": 12827,
+        "female": 11155
+    },
+    "1000912": {
+        "area": "雲林縣崙背鄉",
+        "size": 58.484,
+        "households": 9209,
+        "population": 22118,
+        "male": 11683,
+        "female": 10435
+    },
+    "1000913": {
+        "area": "雲林縣麥寮鄉",
+        "size": 80.1668,
+        "households": 16257,
+        "population": 48314,
+        "male": 23792,
+        "female": 24522
+    },
+    "1000914": {
+        "area": "雲林縣東勢鄉",
+        "size": 48.3562,
+        "households": 5841,
+        "population": 12824,
+        "male": 7091,
+        "female": 5733
+    },
+    "1000915": {
+        "area": "雲林縣褒忠鄉",
+        "size": 37.0552,
+        "households": 4642,
+        "population": 11464,
+        "male": 6144,
+        "female": 5320
+    },
+    "1000916": {
+        "area": "雲林縣臺西鄉",
+        "size": 54.0983,
+        "households": 8393,
+        "population": 20575,
+        "male": 10955,
+        "female": 9620
+    },
+    "1000917": {
+        "area": "雲林縣元長鄉",
+        "size": 71.5872,
+        "households": 9386,
+        "population": 22366,
+        "male": 12217,
+        "female": 10149
+    },
+    "1000918": {
+        "area": "雲林縣四湖鄉",
+        "size": 77.1189,
+        "households": 8515,
+        "population": 20077,
+        "male": 10973,
+        "female": 9104
+    },
+    "1000919": {
+        "area": "雲林縣口湖鄉",
+        "size": 80.4612,
+        "households": 9209,
+        "population": 23839,
+        "male": 12671,
+        "female": 11168
+    },
+    "1000920": {
+        "area": "雲林縣水林鄉",
+        "size": 72.9582,
+        "households": 9535,
+        "population": 21622,
+        "male": 11866,
+        "female": 9756
+    },
+    "1001001": {
+        "area": "嘉義縣太保市",
+        "size": 66.8964,
+        "households": 16174,
+        "population": 39705,
+        "male": 19961,
+        "female": 19744
+    },
+    "1001002": {
+        "area": "嘉義縣朴子市",
+        "size": 49.5737,
+        "households": 17138,
+        "population": 39916,
+        "male": 19961,
+        "female": 19955
+    },
+    "1001003": {
+        "area": "嘉義縣布袋鎮",
+        "size": 61.7307,
+        "households": 9837,
+        "population": 23321,
+        "male": 11916,
+        "female": 11405
+    },
+    "1001004": {
+        "area": "嘉義縣大林鎮",
+        "size": 64.1663,
+        "households": 12330,
+        "population": 29531,
+        "male": 14896,
+        "female": 14635
+    },
+    "1001005": {
+        "area": "嘉義縣民雄鄉",
+        "size": 85.4969,
+        "households": 28639,
+        "population": 69546,
+        "male": 35331,
+        "female": 34215
+    },
+    "1001006": {
+        "area": "嘉義縣溪口鄉",
+        "size": 33.0463,
+        "households": 5327,
+        "population": 12534,
+        "male": 6736,
+        "female": 5798
+    },
+    "1001007": {
+        "area": "嘉義縣新港鄉",
+        "size": 66.0495,
+        "households": 11343,
+        "population": 28851,
+        "male": 15222,
+        "female": 13629
+    },
+    "1001008": {
+        "area": "嘉義縣六腳鄉",
+        "size": 62.2619,
+        "households": 8798,
+        "population": 19893,
+        "male": 10603,
+        "female": 9290
+    },
+    "1001009": {
+        "area": "嘉義縣東石鄉",
+        "size": 81.5821,
+        "households": 9002,
+        "population": 21570,
+        "male": 11434,
+        "female": 10136
+    },
+    "1001010": {
+        "area": "嘉義縣義竹鄉",
+        "size": 79.2925,
+        "households": 7006,
+        "population": 15783,
+        "male": 8245,
+        "female": 7538
+    },
+    "1001011": {
+        "area": "嘉義縣鹿草鄉",
+        "size": 54.3151,
+        "households": 5889,
+        "population": 13350,
+        "male": 7261,
+        "female": 6089
+    },
+    "1001012": {
+        "area": "嘉義縣水上鄉",
+        "size": 69.1198,
+        "households": 19790,
+        "population": 46599,
+        "male": 24045,
+        "female": 22554
+    },
+    "1001013": {
+        "area": "嘉義縣中埔鄉",
+        "size": 129.5016,
+        "households": 16986,
+        "population": 41313,
+        "male": 21424,
+        "female": 19889
+    },
+    "1001014": {
+        "area": "嘉義縣竹崎鄉",
+        "size": 162.2256,
+        "households": 12204,
+        "population": 32004,
+        "male": 16954,
+        "female": 15050
+    },
+    "1001015": {
+        "area": "嘉義縣梅山鄉",
+        "size": 119.7571,
+        "households": 6968,
+        "population": 17124,
+        "male": 9057,
+        "female": 8067
+    },
+    "1001016": {
+        "area": "嘉義縣番路鄉",
+        "size": 117.5269,
+        "households": 4484,
+        "population": 10522,
+        "male": 5609,
+        "female": 4913
+    },
+    "1001017": {
+        "area": "嘉義縣大埔鄉",
+        "size": 173.2472,
+        "households": 1861,
+        "population": 4144,
+        "male": 2091,
+        "female": 2053
+    },
+    "1001018": {
+        "area": "嘉義縣阿里山鄉",
+        "size": 427.8471,
+        "households": 1850,
+        "population": 5151,
+        "male": 2679,
+        "female": 2472
+    },
+    "1001301": {
+        "area": "屏東縣屏東市",
+        "size": 65.067,
+        "households": 80828,
+        "population": 190828,
+        "male": 93051,
+        "female": 97777
+    },
+    "1001302": {
+        "area": "屏東縣潮州鎮",
+        "size": 42.4331,
+        "households": 22691,
+        "population": 53625,
+        "male": 26373,
+        "female": 27252
+    },
+    "1001303": {
+        "area": "屏東縣東港鎮",
+        "size": 29.4635,
+        "households": 18835,
+        "population": 45701,
+        "male": 22793,
+        "female": 22908
+    },
+    "1001304": {
+        "area": "屏東縣恆春鎮",
+        "size": 136.763,
+        "households": 12371,
+        "population": 28533,
+        "male": 14414,
+        "female": 14119
+    },
+    "1001305": {
+        "area": "屏東縣萬丹鄉",
+        "size": 57.4679,
+        "households": 17442,
+        "population": 48597,
+        "male": 25039,
+        "female": 23558
+    },
+    "1001306": {
+        "area": "屏東縣長治鄉",
+        "size": 39.8861,
+        "households": 11722,
+        "population": 29112,
+        "male": 14913,
+        "female": 14199
+    },
+    "1001307": {
+        "area": "屏東縣麟洛鄉",
+        "size": 16.26,
+        "households": 4408,
+        "population": 10430,
+        "male": 5321,
+        "female": 5109
+    },
+    "1001308": {
+        "area": "屏東縣九如鄉",
+        "size": 42.0187,
+        "households": 8095,
+        "population": 21355,
+        "male": 10892,
+        "female": 10463
+    },
+    "1001309": {
+        "area": "屏東縣里港鄉",
+        "size": 68.9208,
+        "households": 9072,
+        "population": 24827,
+        "male": 12463,
+        "female": 12364
+    },
+    "1001310": {
+        "area": "屏東縣鹽埔鄉",
+        "size": 64.3493,
+        "households": 8538,
+        "population": 22961,
+        "male": 11906,
+        "female": 11055
+    },
+    "1001311": {
+        "area": "屏東縣高樹鄉",
+        "size": 90.1522,
+        "households": 9348,
+        "population": 21747,
+        "male": 11407,
+        "female": 10340
+    },
+    "1001312": {
+        "area": "屏東縣萬巒鄉",
+        "size": 60.7315,
+        "households": 7012,
+        "population": 18551,
+        "male": 9677,
+        "female": 8874
+    },
+    "1001313": {
+        "area": "屏東縣內埔鄉",
+        "size": 81.8554,
+        "households": 21380,
+        "population": 52579,
+        "male": 26751,
+        "female": 25828
+    },
+    "1001314": {
+        "area": "屏東縣竹田鄉",
+        "size": 29.0732,
+        "households": 6022,
+        "population": 15359,
+        "male": 8165,
+        "female": 7194
+    },
+    "1001315": {
+        "area": "屏東縣新埤鄉",
+        "size": 59.0102,
+        "households": 3568,
+        "population": 8956,
+        "male": 4690,
+        "female": 4266
+    },
+    "1001316": {
+        "area": "屏東縣枋寮鄉",
+        "size": 57.7347,
+        "households": 9054,
+        "population": 22213,
+        "male": 11463,
+        "female": 10750
+    },
+    "1001317": {
+        "area": "屏東縣新園鄉",
+        "size": 38.3109,
+        "households": 12477,
+        "population": 31514,
+        "male": 16297,
+        "female": 15217
+    },
+    "1001318": {
+        "area": "屏東縣崁頂鄉",
+        "size": 31.2659,
+        "households": 4789,
+        "population": 14333,
+        "male": 7177,
+        "female": 7156
+    },
+    "1001319": {
+        "area": "屏東縣林邊鄉",
+        "size": 15.6233,
+        "households": 6644,
+        "population": 15707,
+        "male": 7944,
+        "female": 7763
+    },
+    "1001320": {
+        "area": "屏東縣南州鄉",
+        "size": 18.97,
+        "households": 3992,
+        "population": 9582,
+        "male": 4862,
+        "female": 4720
+    },
+    "1001321": {
+        "area": "屏東縣佳冬鄉",
+        "size": 30.9842,
+        "households": 7176,
+        "population": 17182,
+        "male": 8827,
+        "female": 8355
+    },
+    "1001322": {
+        "area": "屏東縣琉球鄉",
+        "size": 6.8018,
+        "households": 5263,
+        "population": 12089,
+        "male": 6534,
+        "female": 5555
+    },
+    "1001323": {
+        "area": "屏東縣車城鄉",
+        "size": 49.8517,
+        "households": 3540,
+        "population": 7642,
+        "male": 4058,
+        "female": 3584
+    },
+    "1001324": {
+        "area": "屏東縣滿州鄉",
+        "size": 142.2013,
+        "households": 2992,
+        "population": 6950,
+        "male": 3746,
+        "female": 3204
+    },
+    "1001325": {
+        "area": "屏東縣枋山鄉",
+        "size": 17.2697,
+        "households": 2053,
+        "population": 4963,
+        "male": 2567,
+        "female": 2396
+    },
+    "1001326": {
+        "area": "屏東縣三地門鄉",
+        "size": 196.3965,
+        "households": 2482,
+        "population": 7646,
+        "male": 3797,
+        "female": 3849
+    },
+    "1001327": {
+        "area": "屏東縣霧臺鄉",
+        "size": 278.796,
+        "households": 1122,
+        "population": 3158,
+        "male": 1588,
+        "female": 1570
+    },
+    "1001328": {
+        "area": "屏東縣瑪家鄉",
+        "size": 78.7008,
+        "households": 2321,
+        "population": 6642,
+        "male": 3308,
+        "female": 3334
+    },
+    "1001329": {
+        "area": "屏東縣泰武鄉",
+        "size": 118.6266,
+        "households": 1529,
+        "population": 5190,
+        "male": 2644,
+        "female": 2546
+    },
+    "1001330": {
+        "area": "屏東縣來義鄉",
+        "size": 167.7756,
+        "households": 2388,
+        "population": 7257,
+        "male": 3582,
+        "female": 3675
+    },
+    "1001331": {
+        "area": "屏東縣春日鄉",
+        "size": 160.001,
+        "households": 1551,
+        "population": 4869,
+        "male": 2478,
+        "female": 2391
+    },
+    "1001332": {
+        "area": "屏東縣獅子鄉",
+        "size": 301.0018,
+        "households": 1668,
+        "population": 4822,
+        "male": 2461,
+        "female": 2361
+    },
+    "1001333": {
+        "area": "屏東縣牡丹鄉",
+        "size": 181.8366,
+        "households": 2099,
+        "population": 4706,
+        "male": 2318,
+        "female": 2388
+    },
+    "1001401": {
+        "area": "臺東縣臺東市",
+        "size": 109.7691,
+        "households": 43709,
+        "population": 102338,
+        "male": 50425,
+        "female": 51913
+    },
+    "1001402": {
+        "area": "臺東縣成功鎮",
+        "size": 143.9939,
+        "households": 5550,
+        "population": 12698,
+        "male": 6635,
+        "female": 6063
+    },
+    "1001403": {
+        "area": "臺東縣關山鎮",
+        "size": 58.7351,
+        "households": 3236,
+        "population": 7727,
+        "male": 3962,
+        "female": 3765
+    },
+    "1001404": {
+        "area": "臺東縣卑南鄉",
+        "size": 412.6871,
+        "households": 7096,
+        "population": 16257,
+        "male": 8414,
+        "female": 7843
+    },
+    "1001410": {
+        "area": "臺東縣大武鄉",
+        "size": 69.1454,
+        "households": 2480,
+        "population": 5311,
+        "male": 2779,
+        "female": 2532
+    },
+    "1001409": {
+        "area": "臺東縣太麻里鄉",
+        "size": 96.6523,
+        "households": 4921,
+        "population": 10429,
+        "male": 5474,
+        "female": 4955
+    },
+    "1001407": {
+        "area": "臺東縣東河鄉",
+        "size": 210.1908,
+        "households": 3662,
+        "population": 7727,
+        "male": 4198,
+        "female": 3529
+    },
+    "1001408": {
+        "area": "臺東縣長濱鄉",
+        "size": 155.1868,
+        "households": 2944,
+        "population": 6443,
+        "male": 3555,
+        "female": 2888
+    },
+    "1001405": {
+        "area": "臺東縣鹿野鄉",
+        "size": 89.698,
+        "households": 3048,
+        "population": 6978,
+        "male": 3659,
+        "female": 3319
+    },
+    "1001406": {
+        "area": "臺東縣池上鄉",
+        "size": 82.6854,
+        "households": 3194,
+        "population": 7480,
+        "male": 3809,
+        "female": 3671
+    },
+    "1001411": {
+        "area": "臺東縣綠島鄉",
+        "size": 15.0919,
+        "households": 1296,
+        "population": 4332,
+        "male": 2320,
+        "female": 2012
+    },
+    "1001413": {
+        "area": "臺東縣延平鄉",
+        "size": 455.8805,
+        "households": 1088,
+        "population": 3589,
+        "male": 1835,
+        "female": 1754
+    },
+    "1001412": {
+        "area": "臺東縣海端鄉",
+        "size": 880.0382,
+        "households": 1152,
+        "population": 4330,
+        "male": 2233,
+        "female": 2097
+    },
+    "1001415": {
+        "area": "臺東縣達仁鄉",
+        "size": 306.4454,
+        "households": 1452,
+        "population": 3472,
+        "male": 1852,
+        "female": 1620
+    },
+    "1001414": {
+        "area": "臺東縣金峰鄉",
+        "size": 380.6635,
+        "households": 1220,
+        "population": 3709,
+        "male": 1854,
+        "female": 1855
+    },
+    "1001416": {
+        "area": "臺東縣蘭嶼鄉",
+        "size": 48.3892,
+        "households": 2024,
+        "population": 5180,
+        "male": 2594,
+        "female": 2586
+    },
+    "1001501": {
+        "area": "花蓮縣花蓮市",
+        "size": 29.4095,
+        "households": 43520,
+        "population": 96162,
+        "male": 45870,
+        "female": 50292
+    },
+    "1001502": {
+        "area": "花蓮縣鳳林鎮",
+        "size": 120.5181,
+        "households": 4406,
+        "population": 10084,
+        "male": 5223,
+        "female": 4861
+    },
+    "1001503": {
+        "area": "花蓮縣玉里鎮",
+        "size": 252.3719,
+        "households": 9161,
+        "population": 21077,
+        "male": 11037,
+        "female": 10040
+    },
+    "1001504": {
+        "area": "花蓮縣新城鄉",
+        "size": 29.4095,
+        "households": 8894,
+        "population": 20403,
+        "male": 10248,
+        "female": 10155
+    },
+    "1001505": {
+        "area": "花蓮縣吉安鄉",
+        "size": 65.2582,
+        "households": 35359,
+        "population": 82762,
+        "male": 40939,
+        "female": 41823
+    },
+    "1001506": {
+        "area": "花蓮縣壽豐鄉",
+        "size": 218.4448,
+        "households": 7634,
+        "population": 16565,
+        "male": 8742,
+        "female": 7823
+    },
+    "1001507": {
+        "area": "花蓮縣光復鄉",
+        "size": 157.11,
+        "households": 5261,
+        "population": 11504,
+        "male": 6023,
+        "female": 5481
+    },
+    "1001508": {
+        "area": "花蓮縣豐濱鄉",
+        "size": 162.4332,
+        "households": 1718,
+        "population": 4079,
+        "male": 2286,
+        "female": 1793
+    },
+    "1001509": {
+        "area": "花蓮縣瑞穗鄉",
+        "size": 135.5862,
+        "households": 4780,
+        "population": 10336,
+        "male": 5490,
+        "female": 4846
+    },
+    "1001510": {
+        "area": "花蓮縣富里鄉",
+        "size": 176.3705,
+        "households": 4044,
+        "population": 9354,
+        "male": 4964,
+        "female": 4390
+    },
+    "1001511": {
+        "area": "花蓮縣秀林鄉",
+        "size": 1641.8555,
+        "households": 5386,
+        "population": 17190,
+        "male": 8705,
+        "female": 8485
+    },
+    "1001512": {
+        "area": "花蓮縣萬榮鄉",
+        "size": 618.491,
+        "households": 2203,
+        "population": 6055,
+        "male": 3162,
+        "female": 2893
+    },
+    "1001513": {
+        "area": "花蓮縣卓溪鄉",
+        "size": 1021.313,
+        "households": 1745,
+        "population": 5828,
+        "male": 3141,
+        "female": 2687
+    },
+    "1001601": {
+        "area": "澎湖縣馬公市",
+        "size": 33.9918,
+        "households": 27666,
+        "population": 62864,
+        "male": 31846,
+        "female": 31018
+    },
+    "1001602": {
+        "area": "澎湖縣湖西鄉",
+        "size": 33.3008,
+        "households": 6862,
+        "population": 16212,
+        "male": 8456,
+        "female": 7756
+    },
+    "1001603": {
+        "area": "澎湖縣白沙鄉",
+        "size": 20.0875,
+        "households": 3774,
+        "population": 10159,
+        "male": 5217,
+        "female": 4942
+    },
+    "1001604": {
+        "area": "澎湖縣西嶼鄉",
+        "size": 18.7148,
+        "households": 3238,
+        "population": 8099,
+        "male": 4156,
+        "female": 3943
+    },
+    "1001605": {
+        "area": "澎湖縣望安鄉",
+        "size": 13.7824,
+        "households": 2027,
+        "population": 5360,
+        "male": 2847,
+        "female": 2513
+    },
+    "1001606": {
+        "area": "澎湖縣七美鄉",
+        "size": 6.9868,
+        "households": 1572,
+        "population": 3981,
+        "male": 2020,
+        "female": 1961
+    },
+    "1001701": {
+        "area": "基隆市中正區",
+        "size": 10.2118,
+        "households": 25861,
+        "population": 51411,
+        "male": 25730,
+        "female": 25681
+    },
+    "1001702": {
+        "area": "基隆市七堵區",
+        "size": 56.2659,
+        "households": 23589,
+        "population": 52114,
+        "male": 25951,
+        "female": 26163
+    },
+    "1001703": {
+        "area": "基隆市暖暖區",
+        "size": 22.8283,
+        "households": 17533,
+        "population": 38443,
+        "male": 19098,
+        "female": 19345
+    },
+    "1001704": {
+        "area": "基隆市仁愛區",
+        "size": 4.2335,
+        "households": 19198,
+        "population": 39470,
+        "male": 19288,
+        "female": 20182
+    },
+    "1001705": {
+        "area": "基隆市中山區",
+        "size": 10.5238,
+        "households": 21403,
+        "population": 45390,
+        "male": 22845,
+        "female": 22545
+    },
+    "1001706": {
+        "area": "基隆市安樂區",
+        "size": 18.025,
+        "households": 36823,
+        "population": 79662,
+        "male": 39078,
+        "female": 40584
+    },
+    "1001707": {
+        "area": "基隆市信義區",
+        "size": 10.6706,
+        "households": 24460,
+        "population": 52339,
+        "male": 25674,
+        "female": 26665
+    },
+    "1001801": {
+        "area": "新竹市東區",
+        "size": 33.5768,
+        "households": 92554,
+        "population": 221935,
+        "male": 109483,
+        "female": 112452
+    },
+    "1001802": {
+        "area": "新竹市北區",
+        "size": 15.7267,
+        "households": 65794,
+        "population": 154243,
+        "male": 75098,
+        "female": 79145
+    },
+    "1001803": {
+        "area": "新竹市香山區",
+        "size": 54.8491,
+        "households": 31640,
+        "population": 79619,
+        "male": 40197,
+        "female": 39422
+    },
+    "1002001": {
+        "area": "嘉義市東區",
+        "size": 30.1556,
+        "households": 49018,
+        "population": 116567,
+        "male": 55100,
+        "female": 61467
+    },
+    "1002002": {
+        "area": "嘉義市西區",
+        "size": 29.87,
+        "households": 60325,
+        "population": 144984,
+        "male": 69780,
+        "female": 75204
+    },
+    "0902001": {
+        "area": "金門縣金城鎮",
+        "size": 21.713,
+        "households": 13926,
+        "population": 40487,
+        "male": 20037,
+        "female": 20450
+    },
+    "0902003": {
+        "area": "金門縣金湖鎮",
+        "size": 41.696,
+        "households": 10625,
+        "population": 30271,
+        "male": 15111,
+        "female": 15160
+    },
+    "0902002": {
+        "area": "金門縣金沙鎮",
+        "size": 41.19,
+        "households": 7005,
+        "population": 19696,
+        "male": 9696,
+        "female": 10000
+    },
+    "0902004": {
+        "area": "金門縣金寧鄉",
+        "size": 29.854,
+        "households": 11782,
+        "population": 35075,
+        "male": 17522,
+        "female": 17553
+    },
+    "0902005": {
+        "area": "金門縣烈嶼鄉",
+        "size": 16.003,
+        "households": 3463,
+        "population": 11908,
+        "male": 5870,
+        "female": 6038
+    },
+    "0902006": {
+        "area": "金門縣烏坵鄉",
+        "size": 1.2,
+        "households": 131,
+        "population": 595,
+        "male": 310,
+        "female": 285
+    },
+    "0900701": {
+        "area": "連江縣南竿鄉",
+        "size": 10.4,
+        "households": 2401,
+        "population": 7643,
+        "male": 4333,
+        "female": 3310
+    },
+    "0900702": {
+        "area": "連江縣北竿鄉",
+        "size": 9.9,
+        "households": 961,
+        "population": 2895,
+        "male": 1652,
+        "female": 1243
+    },
+    "0900703": {
+        "area": "連江縣莒光鄉",
+        "size": 4.7,
+        "households": 378,
+        "population": 1578,
+        "male": 1003,
+        "female": 575
+    },
+    "0900704": {
+        "area": "連江縣東引鄉",
+        "size": 3.8,
+        "households": 380,
+        "population": 1550,
+        "male": 973,
+        "female": 577
+    }
+}
